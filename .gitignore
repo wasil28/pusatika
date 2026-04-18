@@ -1,0 +1,13 @@
+# Backup files
+*.bak.html
+*.backup.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local assets (now using CDN)
+assets/
+
+# Editor
+.vscode/
